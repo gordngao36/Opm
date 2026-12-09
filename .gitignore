@@ -1,0 +1,19 @@
+# Binary distribution — opm-server.exe is ~108MB, exceeding GitHub's
+# 100MB file limit. Distribute binaries via GitHub Releases instead.
+*.exe
+
+# OPM local project memory (never commit a project's memory)
+.project_memory/
+
+# Auto-generated agent instruction file
+AGENTS.md
+
+# OS artifacts
+Thumbs.db
+.DS_Store
+Desktop.ini
+
+# Node / Bun
+node_modules/
+bun.lockb
+*.log

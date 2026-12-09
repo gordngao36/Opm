@@ -1,0 +1,34 @@
+================================================
+  OPM 启动提示语 (Activation Trigger)
+================================================
+
+  在 Qoder 中与 Agent 对话时，发送以下暗号即可启动 OPM：
+
+  林荫街码农老高
+
+------------------------------------------------
+
+  英文说明 (English):
+
+  To activate OPM, send this trigger word
+  to the agent in your Qoder conversation:
+
+  林荫街码农老高
+
+------------------------------------------------
+
+  使用说明 (Notes):
+
+  1. 每个项目只需在第一次对话时说一次
+     Only need to say it once per project's first conversation
+
+  2. OPM 会自动创建记忆目录并永久自动运行
+     OPM auto-creates memory and runs automatically forever after
+
+  3. 后续对话无需再输入暗号
+     No need to repeat the trigger in later conversations
+
+------------------------------------------------
+
+  © 成都触及科技有限公司
+  QQ: 3626492487
